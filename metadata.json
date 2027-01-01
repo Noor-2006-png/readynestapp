@@ -1,0 +1,6 @@
+{
+  "name": "ReadyNestCorp Corporate App",
+  "description": "Corporate website and role-based operations portal for ReadyNestCorp with employees, projects, attendance, leave, enquiries, and careers management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
